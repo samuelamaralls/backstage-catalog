@@ -1,0 +1,28 @@
+app:
+  baseUrl: https://backstage.thesams.site
+  title: Portal de Devs
+  cors:
+    origin: ['https://backstage.thesams.site']
+
+ingress:
+  enabled: true
+  className: nginx
+  annotations:
+    nginx.ingress.kubernetes.io/rewrite-target: /
+  host: backstage.thesams.site
+  path: /
+  tls:
+    enabled: true
+    secretName: backstage-tls
+
+postgresql:
+  enabled: true  # usa o PostgreSQL embutido para dev
+
+resources:
+  requests:
+    cpu: 200m
+    memory: 512Mi
+  limits:
+    cpu: 500m
+    memory: 1Gi
+

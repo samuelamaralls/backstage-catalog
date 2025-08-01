@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: team-a
+  description: Time A responsável por serviços internos
+spec:
+  type: team
+  children: []
+  profile:
+    displayName: Time A
+    email: team-a@empresa.com

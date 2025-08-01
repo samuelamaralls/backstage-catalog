@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Location
+metadata:
+  name: teams-catalog
+spec:
+  targets:
+    - ./teams/team-a/group.yaml
+    - ./teams/team-a/team-a1/catalog-info.yaml
+    - ./teams/team-a/team-a2/catalog-info.yaml
